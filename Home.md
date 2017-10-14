@@ -9,7 +9,7 @@ FolioReader-Android is an ePub reader and parser framework written in Java.
 To use FolioReader, create an object of **FolioReader**.
 
 ```java
-FolioReader folioReader = new FolioReader();
+FolioReader folioReader = new FolioReader(context);
 
 ```
 
@@ -18,12 +18,12 @@ Call the function openBook().
 ##### opening book from assets
 
 ```java
-folioReader.openBook(context, "file:///android_asset/adventures.epub");
+folioReader.openBook("file:///android_asset/adventures.epub");
 ```
 ##### opening book from raw
 
 ```java
-folioReader.openBook(context, R.raw.barrett);
+folioReader.openBook(R.raw.barrett);
 ```
 ## Useful information
 
