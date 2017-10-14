@@ -29,3 +29,4 @@ folioReader.openBook(R.raw.barrett);
 
 * [Custom Configuration](https://github.com/codetoart/FolioReader-Android/wiki/Custom-Configuration)
 * [Highlight Event](https://github.com/codetoart/FolioReader-Android/wiki/Highlight-Event)
+* [Providing External Highlight](https://github.com/codetoart/FolioReader-Android/wiki/Providing-External-Highlight)
