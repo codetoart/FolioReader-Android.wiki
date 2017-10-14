@@ -1,10 +1,10 @@
-You can pass custom configuration to **FolioReader** by creating a configuration builder.
+You can pass custom configuration to **FolioReader** by creating a [configuration](https://github.com/codetoart/FolioReader-Android/wiki/Configuration) builder.
 
 ```java
 FolioReader folioReader = new FolioReader();
 Config config = new Config.ConfigBuilder()
                         .nightmode(true) 
-                        .fontSize(12)
+                        .fontSize(1)
                         .setShowTts(true)
                         .font(Font.ANDADA)
                         .themeColor(R.color.grey_color)
