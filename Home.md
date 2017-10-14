@@ -15,7 +15,7 @@ FolioReader folioReader = new FolioReader(context);
 
 Call the function openBook().
 
-### opening book from assets
+#### opening book from assets
 
 ```java
 folioReader.openBook("file:///android_asset/adventures.epub");
