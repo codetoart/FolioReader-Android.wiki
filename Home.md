@@ -25,18 +25,10 @@ folioReader.openBook(context, "file:///android_asset/adventures.epub");
 ```java
 folioReader.openBook(context, R.raw.barrett);
 ```
+## Useful information
 
-##### Custom configuration
-```java
-Config config = new Config.ConfigBuilder()
-                        .nightmode(true)
-                        .fontSize(12)
-                        .setShowTts(true)
-                        .font(Font.ANDADA)
-                        .themeColor(R.color.grey_color)
-                        .build();
-folioReader.openBook(context, "file:///android_asset/adventures.epub", config);
-```
+* [Custom Configuration](https://github.com/codetoart/FolioReader-Android/wiki/Custom-Configuration)
+
 #### Receive Highlight Events
 
 you can get highlight event in your main application when a new highlight is added, removed or modified.
