@@ -1,13 +1,13 @@
 The interface contains events type when highlight is either added , modified or removed.
 
-# HighLightAction.NEW
+#### `HighLightAction.NEW`
 
 When a new highlight is created.
 
-# HighLightAction.MODIFY
+#### `HighLightAction.MODIFY`
 
 When the highlight is modified by either changing its color or adding a new note to the highlight.
 
-# HighLightAction.DELETE
+#### `HighLightAction.DELETE`
 
 When the highlight is removed.
