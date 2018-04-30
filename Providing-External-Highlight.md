@@ -1,6 +1,6 @@
-You can provide highlight data from your application to **FolioReader**.The data structure of [Highlight](https://github.com/codetoart/FolioReader-Android/wiki/Highlight).
+You can provide highlight data from your application to **FolioReader**.The data structure of [Highlight](https://github.com/FolioReader/FolioReader-Android/wiki/Highlight).
 
-You can do that by creating a class which implements [Highlight](https://github.com/codetoart/FolioReader-Android/wiki/Highlight) interface.
+You can do that by creating a class which implements [Highlight](https://github.com/FolioReader/FolioReader-Android/wiki/Highlight) interface.
 
 ```java
 public class HighlightData implements HighLight {
@@ -63,7 +63,7 @@ public class HighlightData implements HighLight {
 
 ```
 
-In you Application
+In your Application.
 
 ```java
 FolioReader folioReader = new FolioReader(context);
