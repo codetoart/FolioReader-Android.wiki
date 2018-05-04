@@ -13,7 +13,6 @@
 <div class="block">Interface contract for last read position</div>
 </div>
 <div class="summary">
-<br>
 <!-- ========== METHOD SUMMARY =========== -->
 <!--   -->
 </a>
@@ -25,7 +24,7 @@
 </tr>
 <tr id="i0" class="altColor">
 <td class="colFirst"><code>java.lang.String</code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="#getbookid">getBookId</a></span>()</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="#getBookId--">getBookId</a></span>()</code>
 <div class="block">Returns the bookId if sent in <code>FolioReader</code>'s openBook() else logic defined in
  <code>FolioActivity.onLoadPublication(EpubPublication)</code> will return the bookId.</div>
 </td>
@@ -33,41 +32,42 @@
 <tr id="i1" class="rowColor">
 <td class="colFirst"><code>java.lang.String</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#getChapterHref--">getChapterHref</a></span>()</code>
-<div class="block">Returns the chapter location from the book's root folder</div>
+<div class="block">Returns the href of the manifest item.</div>
 </td>
 </tr>
 <tr id="i2" class="altColor">
+<td class="colFirst"><code>java.lang.String</code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="#getChapterId--">getChapterId</a></span>()</code>
+<div class="block">Returns the idref of the spine item.</div>
+</td>
+</tr>
+<tr id="i3" class="rowColor">
 <td class="colFirst"><code>int</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#getChapterIndex--">getChapterIndex</a></span>()</code>
 <div class="block">Returns the chapter index from spine tag</div>
 </td>
 </tr>
-<tr id="i3" class="rowColor">
+<tr id="i4" class="altColor">
 <td class="colFirst"><code>java.lang.String</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#getValue--">getValue</a></span>()</code>
 <div class="block">Returns the span id, if usingId true or else returns span index</div>
 </td>
 </tr>
-<tr id="i4" class="altColor">
+<tr id="i5" class="rowColor">
 <td class="colFirst"><code>boolean</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#isUsingId--">isUsingId</a></span>()</code>
 <div class="block">Returns true if span tag has id</div>
 </td>
 </tr>
-<tr id="i5" class="rowColor">
+<tr id="i6" class="altColor">
 <td class="colFirst"><code>java.lang.String</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#toJson--">toJson</a></span>()</code>
 <div class="block">Returns the json format of this object</div>
 </td>
 </tr>
 </table>
-</li>
-</ul>
-</li>
-</ul>
 </div>
 <div class="details">
-<br>
 <!-- ============ METHOD DETAIL ========== -->
 <!--   -->
 </a>
@@ -83,14 +83,14 @@
  <code>FolioActivity.onLoadPublication(EpubPublication)</code> will return the bookId.</div>
 </li>
 </ul>
-<a name="getChapterIndex--">
+<a name="getChapterId--">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
-<h4>getChapterIndex</h4>
-<pre>int&nbsp;getChapterIndex()</pre>
-<div class="block">Returns the chapter index from spine tag</div>
+<h4>getChapterId</h4>
+<pre>java.lang.String&nbsp;getChapterId()</pre>
+<div class="block">Returns the idref of the spine item.</div>
 </li>
 </ul>
 <a name="getChapterHref--">
@@ -100,7 +100,17 @@
 <li class="blockList">
 <h4>getChapterHref</h4>
 <pre>java.lang.String&nbsp;getChapterHref()</pre>
-<div class="block">Returns the chapter location from the book's root folder</div>
+<div class="block">Returns the href of the manifest item.</div>
+</li>
+</ul>
+<a name="getChapterIndex--">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>getChapterIndex</h4>
+<pre>int&nbsp;getChapterIndex()</pre>
+<div class="block">Returns the chapter index from spine tag</div>
 </li>
 </ul>
 <a name="isUsingId--">
@@ -131,8 +141,6 @@
 <h4>toJson</h4>
 <pre>java.lang.String&nbsp;toJson()</pre>
 <div class="block">Returns the json format of this object</div>
-</li>
-</ul>
 </li>
 </ul>
 </li>

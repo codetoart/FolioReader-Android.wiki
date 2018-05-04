@@ -9,8 +9,9 @@ folioReader.setReadPositionListener(new ReadPositionListener() {
         ReadPosition has toJson() method which gives JSON in following format - 
         {
         	bookId : string
-        	chapterIndex : integer
+        	chapterId : string
         	chapterHref : string
+        	chapterIndex : integer
         	usingId : boolean
         	value : string
         }
