@@ -1,16 +1,18 @@
 ![FolioReader logo](https://raw.githubusercontent.com/FolioReader/FolioReaderKit/assets/folioreader.png)
 
- <h1 align="center"> <strong>Welcome to the FolioReader-Android wiki!</strong></h1>
+ <h1 align="center"> <strong>Welcome to the FolioReader-Android Wiki!</strong></h1>
 
 FolioReader-Android is an ePub reader written in Java.
 
 ### Gradle
-Add following dependency to your app build.gradle
+
+Add following dependency to your app build.gradle:
+
 ``` java
-compile 'com.folioreader:folioreader:0.3.7'
+compile 'com.folioreader:folioreader:0.3.8'
 ```
 
-Add maven repository to your top level build.gradle
+Add maven repository to your top level build.gradle:
 
 ```groovy
 allprojects {
@@ -24,7 +26,7 @@ allprojects {
 
 ### Usage
 
-First add activity tag for FolioActivity in your AndroidManifest.xml
+First add activity tag for `FolioActivity` in your `AndroidManifest.xml`:
 
 ```xml
 <activity
@@ -33,20 +35,20 @@ First add activity tag for FolioActivity in your AndroidManifest.xml
     android:theme="@style/AppTheme.NoActionBar"/>
 ```
 
-To use FolioReader, get singleton object of **FolioReader**.
+Get singleton object of `FolioReader`:
 
 ```java
 FolioReader folioReader = FolioReader.getInstance(getApplicationContext());
 ```
 
-Call the function openBook().
+Call the function `openBook()`:
 
-##### opening book from assets
+##### opening book from assets - 
 
 ```java
 folioReader.openBook("file:///android_asset/adventures.epub");
 ```
-##### opening book from raw
+##### opening book from raw - 
 
 ```java
 folioReader.openBook(R.raw.barrett);

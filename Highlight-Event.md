@@ -12,8 +12,8 @@ folioReader.setOnHighlightListener(new OnHighlightListener() {
 );
 ```
 
-Once done with folioReader object don't forget to call static method of FolioReader called clear() - 
+Once done with folioReader object don't forget to call static method `clear()` of `FolioReader` class -
 
 ```java
-FolioReader.clear();
+Folioreader.clear();
 ```
