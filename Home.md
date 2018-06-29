@@ -9,7 +9,7 @@ FolioReader-Android is an ePub reader written in Java.
 Add following dependency to your app build.gradle:
 
 ``` java
-compile 'com.folioreader:folioreader:0.3.9'
+compile 'com.folioreader:folioreader:0.4.0'
 ```
 
 Add maven repository to your top level build.gradle:
@@ -26,14 +26,32 @@ allprojects {
 
 ### Usage
 
-First add activity tag for `FolioActivity` in your `AndroidManifest.xml`:
+First add permissions and activity tag for `FolioActivity` in your `AndroidManifest.xml`:
 
 ```xml
-<activity
-    android:name="com.folioreader.ui.folio.activity.FolioActivity"
-    android:configChanges="orientation|screenSize"
-    android:theme="@style/AppTheme.NoActionBar"/>
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.folioreader.android.sample">
+        
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    
+    <application>
+    
+        ...
+        
+        <activity
+            android:name="com.folioreader.ui.folio.activity.FolioActivity"
+            android:theme="@style/AppTheme.NoActionBar" />
+            
+        ...
+        
+    </application>
+    
+</manifest>
 ```
+
+**Note: In case if you are upgrading to 0.4.0 and above don't forget to remove `android:configChanges="orientation|screenSize"` from `<activity>` tag of `FolioActivity`.**
 
 Get singleton object of `FolioReader`:
 
@@ -46,10 +64,10 @@ Call the function `openBook()`:
 ##### opening book from assets - 
 
 ```java
-folioReader.openBook("file:///android_asset/adventures.epub");
+folioReader.openBook("file:///android_asset/TheSilverChair.epub");
 ```
 ##### opening book from raw - 
 
 ```java
-folioReader.openBook(R.raw.barrett);
+folioReader.openBook(R.raw.adventures);
 ```

@@ -1,25 +1,63 @@
-## `font(int font)`
+### <a name="setAllowedDirection"/> `setAllowedDirection(AllowedDirection allowedDirection)`
 
- * **Parameters:** `font` — you can choose the custom font provided by folioreader
-    * FONT_ANDADA
-    * FONT_LATO
-    * FONT_LORA
-    * FONT_RALEWAY
+Set reading direction mode options for users. This method should be called before [setDirection(Direction)](#setDirection) as it has higher preference.
 
-## `fontSize(int fontSize)`
+Parameters:
 
- * **Parameters:** `fontSize` — you can choose between the font size 1 to 4
+* `allowedDirection` - reading direction mode options for users. Setting to `VERTICAL_AND_HORIZONTAL` users will have choice to select the reading direction at runtime.
 
-## `nightmode(boolean nightMode)`
+<hr />
 
- * **Parameters:** `nightMode` — nightMode will be boolean to enable and disable nightMode
+### <a name="setDirection"/> `setDirection(Direction direction)`
 
-## `themeColor(int themeColor)`
+Set reading direction. This method should be called after [setAllowedDirection(AllowedDirection)](#setAllowedDirection) as it has lower preference.
 
- * **Parameters:** `themeColor` — themeColor will be the color of the icons and text which will be constant in the app
+Parameters: 
 
-     It will be value of color resource for eg: R.color.pink
+* `direction` - reading direction.
 
-## `setShowTts(boolean showTts)`
+<hr />
 
- * **Parameters:** `showTts` — flag to toggle <a href="https://developer.android.com/reference/android/speech/tts/TextToSpeech.html">TextToSpeech</a> feature in folio reader
+### `setFont(int font)`
+
+Parameters: 
+
+* `font` - You can choose custom font provided by FolioReader:
+    * `Constants.FONT_ANDADA` = 1
+    * `Constants.FONT_LATO` = 2
+    * `Constants.FONT_LORA` = 3
+    * `Constants.FONT_RALEWAY` = 4
+
+<hr />
+
+### `setFontSize(int fontSize)`
+
+ Parameters:
+ 
+ * `fontSize` - You can choose `fontSize` from 0 to 4, 0 being textSizeOne till 4 as textSizeFive.
+
+<hr />
+
+### `setNightMode(boolean nightMode)`
+
+ Parameters:
+ 
+ * `nightMode` - `true` makes night mode on.
+
+<hr />
+
+### `setThemeColor(int themeColor)`
+
+ Parameters:
+ 
+ * `themeColor` - Color resource applied app wide as accent color.
+
+<hr />
+
+### `setShowTts(boolean showTts)`
+
+ Parameters:
+ 
+ * `showTts` - flag to toggle <a href="https://developer.android.com/reference/android/speech/tts/TextToSpeech.html">TextToSpeech</a> feature.
+
+<hr />
