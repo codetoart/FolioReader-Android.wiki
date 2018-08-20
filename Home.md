@@ -24,6 +24,34 @@ allprojects {
 }
 ```
 
+### AndroidManifest
+
+Starting with Android 9.0 (API level 28), cleartext support is disabled by default.
+
+{your-app-module}/res/xml/network_security_config.xml
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">127.0.0.1</domain>
+        <domain includeSubdomains="true">localhost</domain>
+    </domain-config>
+</network-security-config>
+```
+
+Then add network_security_config.xml in your app module's AndroidManifest.xml
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest ...>
+    ...
+    <application android:networkSecurityConfig="@xml/network_security_config">
+    ...
+    </application>
+</manifest>
+```
+
 ### Usage
 
 Get singleton object of `FolioReader`:
