@@ -10,7 +10,7 @@ Config config = new Config()
         .setThemeColor(R.color.app_green)
         .setShowTts(true);
 
-FolioReader folioReader = FolioReader.getInstance(getApplicationContext())
+FolioReader folioReader = FolioReader.get()
         .setConfig(config, true)
         .openBook("file:///android_asset/TheSilverChair.epub");
 ```
