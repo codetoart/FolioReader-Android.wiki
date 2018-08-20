@@ -66,7 +66,7 @@ public class HighlightData implements HighLight {
 In your Application.
 
 ```java
-FolioReader folioReader = new FolioReader(context);
+FolioReader folioReader = FolioReader.get();
 
 List<HighlightData> highlightData = new ArrayList<>();
 folioReader.saveReceivedHighLights(
