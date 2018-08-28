@@ -1,16 +1,22 @@
-Construct your implementation of `ReadPosition` or construct by following way from JSON string - 
+Construct your implementation of `ReadPosition` or construct default `ReadPositionImpl` by following way from JSON string - 
+
+Let us suppose you have following JSON in `String jsonString` variable - 
+
+```json
+{
+  "bookId": "_simple_book",
+  "chapterId": "id-idp140724860948704",
+  "chapterHref": "ch03.xhtml",
+  "chapterIndex": 5,
+  "usingId": false,
+  "value": "0"
+}
+```
+
+You can construct default `ReadPositionImpl` using any of these ways - 
 
 ```java
-ObjectReader objectReader = ObjectMapperSingleton.getObjectMapper().reader();
-ReadPosition readPosition = objectReader.forType(ReadPositionImpl.class)
-            .readValue("{\n" +
-                "  \"bookId\" : \"_simple_book\",\n" +
-                "  \"chapterId\" : \"id-idp140724860948704\",\n" +
-                "  \"chapterHref\" : null,\n" +
-                "  \"chapterIndex\" : -1,\n" +
-                "  \"usingId\" : false,\n" +
-                "  \"value\" : \"28\"\n" +
-            "}");
+ReadPosition readPosition = ReadPositionImpl.createInstance(jsonString);
 ```
 
 Or
