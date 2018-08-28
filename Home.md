@@ -11,7 +11,7 @@ Add following dependency to your app module `build.gradle` file:
 ```groovy
 repositories {
     maven {
-        url "http://dl.bintray.com/mobisystech/maven"
+        url 'http://dl.bintray.com/mobisystech/maven'
     }
 }
 
