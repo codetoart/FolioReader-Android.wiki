@@ -20,13 +20,13 @@ folioReader.setReadPositionListener(new ReadPositionListener() {
 });
 ```
 
-Once done with folioReader object don't forget to call static method `clear()` of `FolioReader` class -
-
-```java
-Folioreader.clear();
-```
+See Also - [Clean up code][1]
 
 ReadPosition is broadcasted every time when `FolioPageFragment` goes through `onPause()` which means that can happen at following events - 
 * Back button, Home button or Recent App button is clicked.
-* Close icon is clicked.
 * Drawer icon is clicked.
+* Search menu item is clicked.
+* Device rotation.
+* App goes in background.
+
+[1]: https://github.com/FolioReader/FolioReader-Android/wiki/Clean-up-code
