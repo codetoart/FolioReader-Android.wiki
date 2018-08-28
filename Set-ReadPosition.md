@@ -6,10 +6,10 @@ Let us suppose you have following JSON in `String jsonString` variable -
 {
   "bookId": "_simple_book",
   "chapterId": "id-idp140724860948704",
-  "chapterHref": "ch03.xhtml",
-  "chapterIndex": 5,
+  "chapterHref": null,
+  "chapterIndex": -1,
   "usingId": false,
-  "value": "0"
+  "value": "28"
 }
 ```
 
