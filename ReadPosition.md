@@ -26,7 +26,7 @@
 <td class="colFirst"><code>java.lang.String</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#getBookId--">getBookId</a></span>()</code>
 <div class="block">Returns the bookId if sent in <code>FolioReader</code>'s openBook() else logic defined in
- <code>FolioActivity.onLoadPublication(EpubPublication)</code> will return the bookId.</div>
+ <code>FolioActivity#onBookInitSuccess()</code> will compute the bookId.</div>
 </td>
 </tr>
 <tr id="i1" class="rowColor">
@@ -68,7 +68,7 @@
 <h4>getBookId</h4>
 <pre>java.lang.String&nbsp;getBookId()</pre>
 <div class="block">Returns the bookId if sent in <code>FolioReader</code>'s openBook() else logic defined in
- <code>FolioActivity.onLoadPublication(EpubPublication)</code> will return the bookId.</div>
+ <code>FolioActivity#onBookInitSuccess()</code> will compute the bookId.</div>
 </li>
 </ul>
 <a name="getChapterHref--">
