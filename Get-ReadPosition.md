@@ -8,11 +8,9 @@ folioReader.setReadPositionListener(new ReadPositionListener() {
         /*Here you get the ReadPositionImpl object which implements ReadPosition.
         ReadPosition has toJson() method which gives JSON in following format - 
         {
-        	bookId : string
-        	chapterId : string
-        	chapterHref : string
-        	chapterIndex : integer
-        	usingId : boolean
+        	bookId : string,
+        	chapterHref : string,
+        	usingId : boolean,
         	value : string
         }
         You can save this last read position in your local or remote db*/
