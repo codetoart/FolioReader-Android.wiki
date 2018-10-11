@@ -13,7 +13,7 @@ allprojects {
     repositories {
         ...
         maven { url "https://dl.bintray.com/mobisystech/maven" }
-        maven { url 'https://jitpack.io' }
+        maven { url "https://jitpack.io" }
         ...
     }
 }
@@ -24,7 +24,7 @@ Add following dependency to your app module `build.gradle` file:
 ```groovy
 dependencies {
     ...
-    implementation 'com.folioreader:folioreader:0.5.1'
+    implementation "com.folioreader:folioreader:0.5.1"
     ...
 }
 ```
