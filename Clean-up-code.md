@@ -1,6 +1,6 @@
 * **`FolioReader.clear();`**
 
-    Nullifies readPosition and listeners. <br/>
+    Nullifies readLocator and listeners. <br/>
 This method ideally should be used in `onDestroy()` of `Activity` or `Fragment`. <br/>
 Use this method if you want to use `FolioReader` singleton instance again in the application, <br/>
 else use `FolioReader.stop()` which destruct the `FolioReader` singleton instance. <br/>
