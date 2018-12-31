@@ -2,7 +2,7 @@
 
  <h1 align="center"> <strong>Welcome to the FolioReader-Android Wiki!</strong></h1>
 
-FolioReader-Android is an ePub reader written in Java.
+FolioReader-Android is an EPUB reader written in Java and Kotlin.
 
 ### Gradle
 
